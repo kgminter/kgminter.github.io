@@ -1,260 +1,308 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Longleaf Insurance Solutions LLC: business information and support for Living Made Easy by Kim digital organization tools.">
-  <title>Longleaf Insurance Solutions LLC | Living Made Easy by Kim</title>
+  <meta name="description" content="Kimberly G. Minter of Longleaf Insurance Solutions LLC. North Carolina-licensed Life and Health insurance professional and Benefits Specialist.">
+  <meta name="theme-color" content="#f8f7ef">
+  <title>Longleaf Insurance Solutions LLC | Kimberly G. Minter</title>
+
   <style>
     :root {
       color-scheme: light;
-      --ink:#233c35;
-      --mint:#e7f3ea;
-      --accent:#276749;
-      --paper:#fffdf8;
+      --ink: #263e34;
+      --green: #315b43;
+      --gold: #a88b52;
+      --paper: #faf9f3;
+      --white: #ffffff;
+      --line: #e6e4d9;
     }
 
-    * { box-sizing:border-box; }
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
 
     body {
-      margin:0;
-      background:var(--paper);
-      color:var(--ink);
-      font:17px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;
-    }
-
-    header {
-      padding:20px clamp(22px,6vw,90px);
-      background:#fff;
-      border-bottom:1px solid #e2eae2;
-    }
-
-    .brand {
-      font-size:1rem;
-      font-weight:750;
-      letter-spacing:.04em;
-    }
-
-    .hero {
-      padding:clamp(65px,9vw,125px) clamp(22px,6vw,90px);
-      background:linear-gradient(135deg,#e6f3ea 0%,#f6f4ec 100%);
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.75 Georgia, "Times New Roman", serif;
     }
 
     .wrap {
-      max-width:1060px;
-      margin:auto;
+      max-width: 1080px;
+      margin: auto;
+      padding-left: clamp(22px, 6vw, 76px);
+      padding-right: clamp(22px, 6vw, 76px);
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      padding: 20px 0;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .logo {
+      display: block;
+      width: 155px;
+      height: auto;
+    }
+
+    .header-description {
+      border-left: 1px solid var(--line);
+      padding-left: 22px;
+      font: 13px/1.5 Arial, sans-serif;
+      letter-spacing: .04em;
+      color: #647166;
+    }
+
+    .hero {
+      padding: clamp(65px, 9vw, 110px) 0;
+      background: linear-gradient(135deg, #edf2e9, #f8f7ef);
     }
 
     .eyebrow {
-      color:#316b50;
-      text-transform:uppercase;
-      font-weight:750;
-      letter-spacing:.15em;
-      font-size:.8rem;
+      color: var(--green);
+      font: bold 12px/1.5 Arial, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
     }
 
     h1 {
-      max-width:850px;
-      font-size:clamp(2.5rem,5vw,4.6rem);
-      line-height:1.1;
-      letter-spacing:-.04em;
-      margin:18px 0;
+      max-width: 850px;
+      margin: 18px 0;
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+      font-weight: normal;
     }
 
     .lede {
-      max-width:680px;
-      font-size:1.17rem;
+      max-width: 730px;
+      font-size: 19px;
+      color: #46594d;
     }
 
-    main {
-      padding:65px clamp(22px,6vw,90px);
-    }
+    main { padding: 65px 0 75px; }
+
+    section { margin-bottom: 54px; }
 
     h2 {
-      font-size:clamp(1.6rem,3vw,2.2rem);
-      line-height:1.2;
+      font-size: 29px;
+      line-height: 1.25;
+      font-weight: normal;
+      margin: 0 0 18px;
     }
 
-    .cards {
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(235px,1fr));
-      gap:18px;
-      margin-top:24px;
+    h3 {
+      font: bold 16px/1.4 Arial, sans-serif;
+      color: var(--green);
+      margin: 0 0 8px;
     }
 
-    .card {
-      padding:27px;
-      background:white;
-      border:1px solid #e1e9e3;
-      border-radius:15px;
-      box-shadow:0 8px 25px #2449350a;
+    p { margin: 0 0 16px; }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-top: 25px;
     }
 
-    .card h3 {
-      margin:0 0 9px;
+    .experience-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gold);
+      padding: 25px;
     }
 
-    .card p {
-      margin:0;
+    .experience-card p {
+      margin: 0;
+      font-size: 15px;
     }
 
-    .note {
-      margin-top:48px;
-      background:var(--mint);
-      padding:30px;
-      border-radius:15px;
+    .contact {
+      background: #edf2e9;
+      padding: clamp(25px, 5vw, 42px);
+      border-left: 3px solid var(--gold);
+    }
+
+    .contact a {
+      color: var(--green);
+      font-weight: bold;
     }
 
     a {
-      color:#155b3d;
-      text-underline-offset:3px;
+      text-underline-offset: 4px;
     }
 
     a:focus-visible {
-      outline:3px solid #b57518;
-      outline-offset:4px;
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
     }
 
     footer {
-      padding:25px clamp(22px,6vw,90px);
-      background:#233c35;
-      color:white;
+      background: #263e34;
+      color: white;
+      padding: 28px 0;
+      font: 13px/1.7 Arial, sans-serif;
     }
 
-    footer a {
-      color:#d4f5e0;
+    footer a { color: #e5eadf; }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .header-description {
+        border-left: 0;
+        padding-left: 0;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <header>
-    <div class="wrap brand">
-      LONGLEAF INSURANCE SOLUTIONS LLC
+<header>
+  <div class="wrap header-inner">
+    <img
+      class="logo"
+      src="longleaf-logo.webp"
+      alt="Longleaf Insurance Solutions LLC logo"
+    >
+    <div class="header-description">
+      Independent Life &amp; Health Insurance Professional
     </div>
-  </header>
+  </div>
+</header>
 
-  <section class="hero">
-    <div class="wrap">
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Longleaf Insurance Solutions LLC</div>
+    <h1>Professional experience. Thoughtful benefits support.</h1>
+    <p class="lede">
+      Kimberly G. Minter is a North Carolina-licensed Life &amp; Health
+      insurance professional and Benefits Specialist with experience
+      supporting employee benefits enrollment, insurance education,
+      and benefits administration.
+    </p>
+  </div>
+</section>
 
-      <div class="eyebrow">
-        Introducing Living Made Easy by Kim
-      </div>
+<main>
+  <div class="wrap">
 
-      <h1>
-        Practical tools for a more organized life.
-      </h1>
-
-      <p class="lede">
-        We're developing easy-to-use digital organizers designed to help make
-        everyday responsibilities more manageable, from pet care and household
-        records to personal planning.
+    <section aria-labelledby="about">
+      <h2 id="about">About Kimberly</h2>
+      <p>
+        With experience in employee benefits enrollment and insurance
+        support, Kimberly helps employees better understand their
+        available coverage and navigate the enrollment process.
       </p>
+      <p>
+        Her professional background includes supporting large employer
+        groups across a variety of industries, assisting with benefits
+        questions, explaining plan options, documenting enrollment
+        information, and helping resolve enrollment and system issues.
+      </p>
+      <p>
+        Kimberly brings together insurance knowledge, technology
+        experience, and a practical approach to employee support.
+      </p>
+    </section>
 
-    </div>
-  </section>
+    <section aria-labelledby="experience">
+      <h2 id="experience">Professional Experience</h2>
+      <div class="experience-grid">
 
-  <main>
-    <div class="wrap">
-
-      <section aria-labelledby="about">
-
-        <h2 id="about">About us</h2>
-
-        <p>
-          Longleaf Insurance Solutions LLC is the business behind the
-          Living Made Easy by Kim digital organization initiative.
-          Our goal is to create thoughtful tools that are simple
-          to understand and convenient to use.
-        </p>
-
-      </section>
-
-      <section aria-labelledby="tools">
-
-        <h2 id="tools">What we're working on</h2>
-
-        <div class="cards">
-
-          <div class="card">
-            <h3>Pet life &amp; health</h3>
-            <p>
-              Organize pet profiles, appointments and important
-              care information.
-            </p>
-          </div>
-
-          <div class="card">
-            <h3>Everyday finances</h3>
-            <p>
-              Bring budgets, bills and financial planning
-              details into one place.
-            </p>
-          </div>
-
-          <div class="card">
-            <h3>Home &amp; life</h3>
-            <p>
-              Keep household and personal information easier
-              to find and manage.
-            </p>
-          </div>
-
+        <div class="experience-card">
+          <h3>Life &amp; Health Insurance</h3>
+          <p>
+            North Carolina-licensed insurance professional with
+            experience supporting insurance education and enrollment.
+          </p>
         </div>
 
-        <p>
-          <strong>Coming soon:</strong>
-          These mobile applications are in planning and development;
-          they are not yet available for download.
-        </p>
+        <div class="experience-card">
+          <h3>Employee Benefits</h3>
+          <p>
+            Experience with core and voluntary benefits, employee
+            questions, eligibility, enrollment changes, and coverage
+            explanations.
+          </p>
+        </div>
 
-      </section>
+        <div class="experience-card">
+          <h3>Enrollment &amp; Administration</h3>
+          <p>
+            Familiarity with benefits platforms, carrier coordination,
+            enrollment documentation, and troubleshooting.
+          </p>
+        </div>
 
-      <section class="note" aria-labelledby="contact">
+        <div class="experience-card">
+          <h3>Employee Support</h3>
+          <p>
+            Inbound and outbound communication, benefits education,
+            issue resolution, and clear, professional documentation.
+          </p>
+        </div>
 
-        <h2 id="contact">Contact &amp; support</h2>
+      </div>
+    </section>
 
-        <p>
-          For questions about Living Made Easy by Kim, contact
-          <a href="mailto:support@longleafis.com">
-            support@longleafis.com
-          </a>.
-        </p>
+    <section class="contact" aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p>
+        For professional and general business inquiries:
+      </p>
+      <p>
+        <strong>Kimberly G. Minter</strong><br>
+        Longleaf Insurance Solutions LLC
+      </p>
+      <p>
+        <a href="tel:+19802920330">980-292-0330</a><br>
+        <a href="mailto:kim@longleafis.com">kim@longleafis.com</a>
+      </p>
+    </section>
 
-        <p>
-          For general business inquiries, contact
-          <a href="mailto:kim@longleafis.com">
-            kim@longleafis.com
-          </a>.
-        </p>
+  </div>
+</main>
 
-      </section>
-
+<footer>
+  <div class="wrap footer-inner">
+    <div>
+      &copy; <span id="year">2026</span>
+      Longleaf Insurance Solutions LLC. All rights reserved.
     </div>
-  </main>
-
-  <footer>
-    <div class="wrap">
-
-      &copy;
-      <span id="year">2026</span>
-      Longleaf Insurance Solutions LLC.
-      All rights reserved.
-
-      <br>
-
-      <a href="privacy.html">
-        Privacy Policy
-      </a>
-
+    <div>
+      <a href="privacy.html">Privacy Policy</a>
     </div>
-  </footer>
+  </div>
+</footer>
 
-  <script>
-    document.getElementById('year').textContent =
-      new Date().getFullYear();
-  </script>
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
 
 </body>
 </html>
